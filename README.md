@@ -3,7 +3,7 @@
 Página web E-Commerce de una pizzería con sistema de carrito y manejo de sesión de usuario.
 
 ## Demo de la página web
-[> Haz click aquí para visitar la web <](https://cmssandoval.github.io/desafio-pizzeria-mamma-mia/)
+[> Haz click aquí para visitar la web <](https://cmssandoval.github.io/pizzeria-mamma-mia/)
 
 ## Preview
 ![Home](./.github/assets/cmssandoval.github.io_desafio-pizzeria-mamma-mia_Home.png)
